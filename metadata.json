@@ -1,0 +1,5 @@
+{
+  "name": "LoanFlow - Smart Loan Tracker",
+  "description": "A comprehensive loan management dashboard featuring loan requests, approval workflows, repayment tracking, and AI-powered financial reporting.",
+  "requestFramePermissions": []
+}
